@@ -45,6 +45,7 @@ body::before { opacity: .025; }
 .gal-rail::before { border-color: #e3c3b2; background: #fff1e4; }
 .gal-thumb { background: #d57446; }
 .lb { background: #3b251bd9; }
+.lb.out { background-color: transparent; transition: background-color .1s linear; }
 .lb .lbc { background: #22150f; }
 .stat, .step { border-color: var(--line); }
 .step { background: #fffdf9; }
